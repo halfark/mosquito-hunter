@@ -1,6 +1,9 @@
 // Minimal offline cache: network first, fall back to cache.
-const CACHE = 'mosquito-hunter-v1';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg'];
+const CACHE = 'komari-v2';
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg',
+  'fonts/titan-one-latin-400-normal.woff2', 'fonts/titan-one-latin-ext-400-normal.woff2',
+  'fonts/baloo-2-latin-600-normal.woff2', 'fonts/baloo-2-latin-ext-600-normal.woff2',
+  'fonts/baloo-2-latin-800-normal.woff2', 'fonts/baloo-2-latin-ext-800-normal.woff2'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });

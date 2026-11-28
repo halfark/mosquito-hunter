@@ -1,11 +1,12 @@
-# Mosquito Hunter
+# Komáři
 
 An AR camera game for Android. The rear camera is the background, mosquitoes spawn all around you
 and fly closer — turn the phone to find them, line one up in the crosshair and tap to shoot before it bites.
 
 - Aim with the phone's motion sensors; arrows point to mosquitoes off screen (red = about to bite)
 - The buzz gets louder and pans left/right as a mosquito gets close
-- Far shots score more; three bites and it's over
+- Far shots and quick combos (up to ×5) score more; three bites and it's over
+- Top-10 leaderboard with player names, stored on the device
 - Without motion sensors it falls back to "tap the mosquito" mode
 - Fully offline: the Android app has no internet permission
 
@@ -13,7 +14,7 @@ and fly closer — turn the phone to find them, line one up in the crosshair and
 
 | Path | What |
 |---|---|
-| `docs/` | The game itself (plain HTML/JS, no build step) plus `privacy.html`. Served by GitHub Pages and bundled into the app. |
+| `docs/` | The game itself (plain HTML/JS, no build step), bundled fonts (SIL OFL) and `privacy.html`. Served by GitHub Pages and bundled into the app. |
 | `app/` | Small Android shell (one Java activity with a WebView) that loads the game from its assets. |
 | `.github/workflows/build.yml` | Builds a test APK and a release AAB on every push and attaches them to a GitHub release. |
 
@@ -21,8 +22,8 @@ and fly closer — turn the phone to find them, line one up in the crosshair and
 
 Every push to `main` creates a release under **Releases** with:
 
-- `mosquito-hunter-test-N.apk` – install directly on a phone
-- `mosquito-hunter-play-N.aab` – the bundle to upload to Google Play (only signed when the secrets below exist)
+- `komari-test-N.apk` – install directly on a phone
+- `komari-play-N.aab` – the bundle to upload to Google Play (only signed when the secrets below exist)
 
 ### Signing for Google Play
 
